@@ -1,6 +1,6 @@
 # skills-life
 
-Life and work skills: travel planning, CV and job decisions, business-model working set, long X posts.
+Life and work skills: travel planning, CV and job decisions, business-model working set, long X posts. Also meeting notes and customer service proposals.
 
 Agent Skills for Cursor and Claude Code. Each folder holds one skill (`<name>/SKILL.md`).
 
@@ -8,7 +8,7 @@ Agent Skills for Cursor and Claude Code. Each folder holds one skill (`<name>/SK
 
 Symlink a skill folder into `~/.cursor/skills/` and/or `~/.claude/skills/`, or use a project-level `.cursor/skills/` or `.claude/skills/` folder. Do not clone this repo over an existing skills folder.
 
-## Skills (19)
+## Skills (21)
 
 - `bilingual-cv-localize`
 - `business-model-numbers`
@@ -21,9 +21,11 @@ Symlink a skill folder into `~/.cursor/skills/` and/or `~/.claude/skills/`, or u
 - `cv-role-tailor`
 - `destination-brief`
 - `jobs-decision`
+- `meeting-notes-generator`
 - `packing-list`
 - `pre-trip-checklist`
 - `rail-booking`
+- `service-proposal`
 - `travel-budget`
 - `travel-routing`
 - `trip-itinerary-planning`
