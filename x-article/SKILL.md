@@ -4,10 +4,11 @@ description: >-
   Use when the user wants an X Article (the long-form editor on x.com with a
   title, cover, headings and images) written, or wants a post turned into one.
   Covers the account check, structure, editor formatting, cover and images,
-  natural voice, and the paste-ready hand-off plus share post.
+  natural voice, a For You ranker check, and the paste-ready hand-off plus share
+  post.
 metadata:
   pattern: workflow
-  version: 1.1.0
+  version: 1.3.0
 ---
 # X Article
 
@@ -56,7 +57,17 @@ Run these on the draft together with the step 4b read-aloud test.
 - Rewriting means reorganizing, not smoothing. After cutting, put back the life, then read it aloud.
 - Source: Addy Osmani, "Good writing, with or without an agent" (2026-12-08), https://x.com/addyosmani/status/2130198795678015606
 
+## 5c. How the For You ranker reads it (owner, 2026-12-12)
+Apply x-long-post step 4d (from xai-org/x-algorithm) to the share post and to the Article's title and opening, since that is what the feed shows strangers first.
+- The share post is what gets ranked in the feed: write it so a non-follower gets the idea in its first line, with no bait that invites mutes or reports.
+- Space the share post out from your other posts that day; the ranker shrinks repeat posts from the same author.
+- Added notes there marked *unverified* come from one growth marketer's reading of X's code, not checked; the user's standing rules stay on top (their own thinking first, plain systems-engineer voice, no follower-growth framing, exact-text approval before anything goes out).
+- Write the title, the opening and the share post for a first-time reader, and for saves and sends rather than likes: the share post should finish "Someone will send this to ___ because ___". *unverified*
+- A good Article that flopped can be shared again, up to three times, with a rewritten share post that has a new first line; a word-for-word repost within 48 hours is removed. *unverified*
+
 ## History
+- 1.3.0 (2026-12-24): added the first-time-reader, saves-and-sends and rewrite notes to step 5c, marked unverified; includes the 1.2.0 step 5c, which had only been in the bot-local copy.
+- 1.2.0 (2026-12-12): added step 5c, the For You ranker check, pointing to x-long-post step 4d (owner t135u/t136u).
 - 1.1.0 (2026-12-11): added step 5b, draft and self-review checks from Addy Osmani's article on good writing (owner card t519s2361). The file had no version before this.
 
 ## 6. Hand off

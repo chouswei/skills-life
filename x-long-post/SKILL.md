@@ -4,11 +4,11 @@ description: >-
   Use when the user wants a long X post (Premium, up to 25,000 characters) or an
   X Article written and made ready to publish. Covers the account check, the
   structure that holds readers past the "show more" cut, a natural-voice check,
-  content rules, closing hashtags, images, and the hand-off (draft card or
-  intent link) the user posts from.
+  content rules, a For You ranker check, closing hashtags, images, and the
+  hand-off (draft card or intent link) the user posts from.
 metadata:
   pattern: workflow
-  version: 1.5.0
+  version: 1.7.0
 ---
 # X long post
 
@@ -28,7 +28,7 @@ These patterns come from posts that did well. They are a starting point, not a l
 6. Short paragraphs, one idea each, with a blank line between them.
    - When the post lists parallel items (steps, tools, reasons), write them as bullets, one per line, each starting with "- " or "• ". Keep the surrounding prose as paragraphs.
 7. Personal, first-person voice. Lowercase is fine if that's how the user writes.
-8. Quoting a post that is already spreading borrows its audience.
+8. Don't quote a post that is already spreading just to borrow its audience. When several posts in one feed share the same source, only one is shown, so a quote competes with the original. Borrow the format and bring your own story and image. *unverified*
 9. For a how-to, use 3 to 6 short headed parts (this earns bookmarks), then a one- or two-sentence takeaway.
 10. End on one specific question to the reader (about their own setup or choice, not "thoughts?"), just before the hashtags. Replies feed reach.
 
@@ -77,7 +77,7 @@ Example (archify intro, 2026-12-08):
 - Natural: "My answer: as a check, not a replacement." / "It won't parse Mermaid for you, host your diagrams or let you edit them visually."
 
 ## 4c. Draft and self-review checks
-Run these on the draft before the read-aloud test in step 7.
+Run these on the draft before the read-aloud test in step 7, then the step 4d ranker check.
 - Copy-paste test: if a paragraph could be pasted into someone else's piece on the same topic, it's fluff. Cut it down to what only this piece has: your measurement, anecdote, counterargument or change of mind. If the whole draft fails, the problem is content, not wording; go back to the user's records for what's new.
 - Connective test: where two short sentences sit side by side, try "because", "although" or "so" between them. If none fits without inventing a link, the pair isn't an argument. Rewrite or cut.
 - One reader: picture one specific reader, and note what they already know and what they still need. The piece lives in that gap.
@@ -88,7 +88,22 @@ Run these on the draft before the read-aloud test in step 7.
 - Rewriting means reorganizing, not smoothing. After cutting, put back the life, then read it aloud (step 4b).
 - Source: Addy Osmani, "Good writing, with or without an agent" (2026-12-08), https://x.com/addyosmani/status/2130198795678015606
 
+## 4d. How the For You ranker reads a post (owner, 2026-12-12)
+From the README of xAI's open-sourced feed code, https://github.com/xai-org/x-algorithm. Use it to check a draft, not to game the feed. Leave the weight numbers out of drafts and decisions; they change, and the README warns they scale each viewer's predicted chance of an action, not raw counts.
+Added notes marked *unverified* come from one growth marketer's reading of X's published algorithm code (https://x.com/_sgarbini/status/2135661813052395989), not checked against the code; its weights and multipliers are left out. The user's standing rules stay on top: their own thinking first, in a plain systems-engineer voice, no follower-growth framing, and nothing goes out until the user approves the exact text.
+- Each post is scored on how likely this particular viewer is to like, reply, repost, share, click or linger on it, and also how likely they are to block, mute or report it. Bait, outrage hooks and filler that annoy people cost reach, so the honest-note and natural-voice rules (steps 2.4 and 4b) help ranking too. Write for saves and sends rather than likes: before showing a draft, finish "Someone will send this to ___ because ___". *unverified*
+- Each extra post from the same author in a viewer's feed is shrunk by a decaying factor. Prefer one strong post over a burst; space related posts out instead of posting them back to back. Background only, never a reason to post more: of the many posts scored each time someone opens For You, only a small share are shown. *unverified*
+- Posts reach people who don't follow the author only at a discount, and so do replies and reposts, even from accounts the viewer follows. Write for a first-time reader: the opening lines must make sense to a stranger with no context; open with the problem or the number, not an announcement, and don't lean on an earlier post or an in-joke. *unverified*
+- Replies build a relationship with the person answered; posts are what reach new readers. Many replies to strangers can be removed or marked as spam. Draft the user's own post before reply drafts, and offer to turn their best reply of the day into a post. *unverified*
+- Background, not a target: replies between accounts that follow each other may carry more weight than replies from one-way followers. *unverified*
+- Authors with few impressions get a lift toward a better position. A small account still gets a fair look, so put the real claim up front where that look lands. The first hours after posting, and the first views, decide how far a post goes. When the user picks the time, suggest the best piece at the start of their busiest hour. *unverified*
+- Whether a post can be shown at all is decided separately, from the viewer's blocks, mutes and muted keywords and from labels on posts and accounts. Never write in ways that invite reports or blocks to "boost" engagement. A bad link, or replying too fast, can quietly hide an account from strangers. When reach drops, check the account labels at https://x.com/i/jf/under_the_hood before blaming the content. *unverified*
+- Likes from a link opened in a chat don't count toward ranking; only likes from people who saw the post in their Home feed do. *unverified*
+- A good post that flopped can be tried again, up to three times, as a rewrite with a new first line. A word-for-word repost within 48 hours, or one people have already seen, is removed. *unverified*
+
 ## History
+- 1.7.0 (2026-12-24): folded ten For You ranking notes from a marketer's guide, marked unverified, into step 4d and changed step 2.8 on quoting spreading posts; includes the 1.6.0 step 4d, which had only been in the bot-local copy.
+- 1.6.0 (2026-12-12): added step 4d, how the For You ranker reads a post, from xai-org/x-algorithm (owner t135u/t136u).
 - 1.5.0 (2026-12-11): added step 4c, draft and self-review checks from Addy Osmani's article on good writing (owner card t519s2361).
 
 ## 5. Hashtags (owner, 2026-11-01)
